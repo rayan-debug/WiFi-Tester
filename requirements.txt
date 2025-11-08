@@ -1,0 +1,7 @@
+scapy
+cryptography
+pyshark
+
+# Optional/Recommended (not required by the script but useful for real auditing):
+# hashcat
+# pycryptodome
